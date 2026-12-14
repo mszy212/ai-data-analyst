@@ -1,0 +1,16 @@
+# 依赖装到项目独立目录，不进仓库（README 给了安装命令）
+.deps/
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# API-key 相关文件绝不能进仓库（key 只从本机文件读）
+*.key
+key*.txt
+
+# 改代码前的备份文件，不进仓库
+*.bak
+
+# 运行生成的报告（README 已说明如何重新生成）
+output/
